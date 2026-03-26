@@ -33,7 +33,8 @@ const CONFIG = {
       '--no-first-run',
       '--no-zygote',
       '--single-process',
-      '--disable-gpu'
+      '--disable-gpu',
+      '--lang=zh-CN'
     ]
   }
 };
